@@ -366,11 +366,3 @@ One important lesson was that a machine learning project is not only about train
 ## 👨‍💻 Author
 
 **Ramu Verma**
-
-Built as a personal project to practice **Python, Machine Learning, Data Analysis, and Software Engineering**.
-
----
-
-## ⚠️ Disclaimer
-
-This project is for educational and portfolio purposes only. It is not financial advice and should not be used as the sole basis for investment decisions.
